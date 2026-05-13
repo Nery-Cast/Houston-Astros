@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <script src="Merch.js"></script> <!--Aun no lo tienes, crealo-->
+    <style>
+        .row{
+            margin: 0 50;
+        }
+        .col{
+            margin: 20px ;
+            padding: 20px;
+            background-color: white;
+            border-radius: 50px; 
+            border: solid #EB6E1F 5px;
+        }
+        .josefin-sans {
+            font-family: "Josefin Sans", sans-serif;
+            font-optical-sizing: auto;
+             font-weight: 400;
+             font-style: normal;
+            font-size: 20px;
+
+}
+        .navbar{
+             background-color: rgb(247, 89, 32);
+            padding: 5px;
+            transition: 800ms;
+            color: white;
+        }
+        .navbar:hover{
+            padding: 50px;
+            background-color: coral;
+        }
+        .c1{
+            color: white;
+            text-decoration: none;
+            transition: 1000ms;  
+            border-radius: 5px;
+        }
+        .c1:hover{
+            color: rgb(222, 247, 80);
+            font-size: 27px;
+            background-color: rgb(77, 117, 150);
+            border-color: rgb(63, 115, 145);
+            padding: 10px;
+            transition: 250ms;
+        }
+        .col-md-4{
+            margin: 40px 0; 
+        }
+        .col-4{
+    padding: 20px;
+    transition: 1000ms;
+    }
+    .card{
+      width: 350px;
+      height: 350px;
+      transition: 700ms;
+      background-color: #afafaf;
+      border-radius: 40px;
+      color: #002D62;
+    }
+    .card:hover{
+      margin: 15px 8px;
+      width: 365px;
+      height: 365px;
+      background-color: #abd6f8;
+    }
+    .Lol{
+        font-size: 22px;
+    }
+    form{
+      transition: 1000ms;
+      background-color: #EB6E1F;
+    }
+    form:hover{
+      background-color: #afafaf;
+      color:#002D62;
+    }
+    .img-fluid{
+        border-radius: 70px;
+        width: 220px;
+        height: 220px;
+        transition: 200ms;
+    }
+    .img-fluid:hover{
+        height: 260px;
+        width: 260px;
+        
+    }
+    input{
+        background-color: #66aeff;
+    }
+    select{
+        background-color: #66aeff;
+    }
+    .ola{
+    color: #EB6E1F;
+    transition: 100ms;
+    
+}
+.ola:hover{
+    border-radius: 70px;
+    padding: 10px;
+    background-color: #000000;
+    
+}
+.BOTONCITO{
+  border-style: dashed;
+  background-color: #002D62;
+  font-size: 30px;
+  color: azure;
+}
+    </style>
+</head>
+<body style="border: #F45B26 solid 5px; background-color: #002D62;" id="Hola">
+    <nav class="navbar navbar-expand-sm ">
+        <div class="container-fluid">
+            <div class="nav-item">
+            <ul class="navbar-nav josefin-sans">
+                <li class="nav-item" style="margin: 0 20px;">
+                    <a class="josefin-sans c1" href="index.html">HOUSTON ASTROS</a>
+                </li>
+                
+                <li class="nav-item" style="margin: 0 60px;">
+                    <a class="josefin-sans c1" href="#Carrito">Ir al Carrito</a>
+                </li>
+
+                <li class="nav-item" style="margin: 0 60px;">
+                    <a class="josefin-sans c1" href="Partidos.html">Estadio</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <br>
+    <center>
+      <h3 style="background-color: slategray; padding: 20px;">AQUI ENCONTRARAS LA MEJOR MERCH DE HOUSTON ASTROS!!</h3>
+    </center>
+    
+    <br><br><br>
+    <center>
+        <div class="container josefin-sans">
+  <div class="row gy-3">
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Gorra</h5>
+          <img class="img-fluid" src="https://cdn.shopify.com/s/files/1/0595/9915/9452/products/9286948519966_720x.jpg?v=1667131327" alt="">
+          <br>
+          <div class="Lol"><p class="card-text">$$999</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Jersey</h5>
+          <img class="img-fluid" src="https://fanatics.frgimages.com/houston-astros/mens-mitchell-and-ness-craig-biggio-black-houston-astros-authentic-batting-practice-jersey_ss5_p-200651932+u-usr6fc7xhqmailvbtmkh+v-r4wc7jm6na2jthnzeu3h.jpg?_hv=2&w=400" alt="">
+          <p class="card-text">$$1,428.72</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Pantalon</h5>
+          <img class="img-fluid" src="https://images.footballfanatics.com/houston-astros/mens-mitchell-and-ness-x-dj-screw-black-houston-astros-tear-away-pants_ss5_p-203102807+u-u4l9ys0nquwhgutxb3a0+v-frixlzu3o9occdzaay80.jpg?_hv=2&w=400" alt="">
+          <p class="card-text">$$5294</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="row g-4">
+        <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Termo</h5>
+          <img class="img-fluid" src="https://fanatics.frgimages.com/houston-astros/tervis-houston-astros-24oz-forever-fan-classic-tumbler_ss5_p-200683309+u-mfd8pn6ah19fhoyomjcl+v-9of6zvplem41lkeo1k8z.jpg?_hv=2&w=400" alt="">
+          <p class="card-text">$$213.72</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Tenis</h5>
+          <img class="img-fluid" src="https://i.ebayimg.com/images/g/9v8AAOSwnq9n7091/s-l960.webp" alt="">
+          <p class="card-text">$$224.29</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Chamarra</h5>
+          <img class="img-fluid" src="https://cdn.shopify.com/s/files/1/0595/9915/9452/files/60684040_JKT_MLB_ALPHA_HOUAST_NVY_WHT_F_300x.png?v=1758171678" alt="">
+          <p class="card-text">$$5499</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</center>
+<br><br><br>
+<center> 
+  <!--Aqui comienza el form , recuerda que el form tiene que tener id de "Carrito"-->
+    
+  <form action="" id="Carrito" style="margin: 0px 400px; border-radius: 40px; border: #000000 solid; padding: 60px;" >
+    <h1 style="background-color: rgb(143, 143, 143); border-radius: 60px; border-style: dashed;">Bienvenido al carrito</h1>
+    <h4>¿Que desea comprar?</h4>
+    <br><br>
+    <label for=""><h5>Seleccione un producto de la lista:</h5> </label>
+    <select name="" id="Merch">
+      <option value="Gorra">Gorra</option>
+      <option value="Jersey">Jersey</option>
+      <option value="Pantalón">Pantalón</option>
+      <option value="Termo">Termo</option>
+      <option value="Tenis">Tenis</option>
+      <option value="Chamarra">Chamarra</option>
+    </select>
+    <br><br>
+    <label for="">¿Desea envio a domicilio?</label>
+    <select name="" id="Envio">
+      <option value="Si">Si</option>
+      <option value="No">No</option>
+    </select>
+    <br><br>
+    <label for="">Ingrese su correo electronico</label>
+    <input type="text" id="Correo">
+    <br><br>
+    <button type="button" class="BOTONCITO" onclick="Comprar()">Comprar</button>
+
+  </form>
+  <!--Aqui termina el form-->
+</center>
+<br><br><br>
+<center>
+    <a href="#Hola" class="ola" style="text-decoration: none;">Volver arriba</a>
+</center>
+
+
+<br><br><br>
+<footer style="background-color: #000000;">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <h5 style="font-size: 15px;">Houston-Astros//Pagina</h5>
+            </div>
+            <div class="col-4">
+                <h5 style="font-size: 15px;">Contacto</h5>
+                <p>Nery Alberto Castillo López</p>
+                <p>ncastillo102189@ppsc.edu.mx</p>
+            </div>
+            <div class="col-4">
+                <h5 style="font-size: 15px;">Fuentes oficiales</h5>
+                <a style="color: #002D62;" href="https://www.mlbshop.com/houston-astros/t-14553163+z-871253-930065732">mlb-oficialonline shop</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+</body>
+</html>

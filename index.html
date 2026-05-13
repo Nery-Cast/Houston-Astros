@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+    <style>
+
+        .josefin-sans {
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+
+}
+    .tamaño{
+        font-size: 26px;
+        text-align: center;
+    }
+    
+
+        .bungee-regular {
+    font-family: "Bungee", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 33px;
+    text-align: center;
+}
+    </style>
+    <style>
+    
+        .col{
+            margin: 20px ;
+            padding: 20px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 50px; 
+            border: solid #EB6E1F 3px;  
+        }
+        .col-md-4{
+            margin: 40px 0; 
+        }
+        
+        .navbar{
+            background-color: rgb(247, 89, 32);
+            padding: 5px;
+            transition: 800ms;
+            color: white;
+        }
+        .c1{
+            color: white;
+            text-decoration: none;
+            transition: 1000ms;  
+            border-radius: 5px;
+            
+        }  
+        .c1:hover{
+            color: rgb(222, 247, 80);
+            font-size: 27px;
+            background-color: rgb(77, 117, 150);
+            border-color: rgb(63, 115, 145);
+            padding: 10px;
+            transition: 250ms;
+        }
+        .navbar:hover{
+            padding: 50px;
+            background-color: coral;
+        }
+
+        .carousel-item img {
+        width: 100%;
+        height: 550px;
+        object-fit: cover;
+    }
+
+.card{
+    background-color: slategray;
+    height: 500px;
+    text-align: center;
+    border: #F45B26 solid ;
+    border-style: dashed;
+    transition: 200ms;
+}
+.card:hover{
+    transform: translate(Y(-20px));
+    height: 515px;
+    margin: 15px 10px;
+    border-style: groove;
+    background-color: rgb(253, 238, 238);
+    color: #EB6E1F;
+    font-size: 22px;
+}
+.imCard{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.col-4{
+    padding: 20px;
+    transition: 1000ms;
+}
+.ola{
+    color: #EB6E1F;
+    transition: 100ms;
+    
+}
+.ola:hover{
+    border-radius: 70px;
+    padding: 10px;
+    background-color: #000000;
+    
+}
+    </style>
+</head>
+<body id="Inicio" style="background-color: #002D62; border: #F45B26 solid 5px;">
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+            <div class="nav-item">
+            <ul class="navbar-nav josefin-sans">
+                <li class="nav-item" >
+                    <a class="josefin-sans c1" href="#HOUSTON" style="margin: 0px 20px;">HOUSTON ASTROS</a>
+                </li>
+                <li class="nav-item" style="margin: 0 60px;">
+                    <a class="josefin-sans c1" href="#Mejores">Mejores Jugadores</a>
+                </li>
+                <li class="nav-item" style="margin: 0 60px;">
+                    <a class="josefin-sans c1" href="Merch.html">MERCH HA</a>
+                </li>
+                <li class="nav-item"style="margin: 0 60px;">
+                    <a class="josefin-sans c1" href="Partidos.html">Estadio</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+        
+    </nav>
+
+    <div id="demo" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+        
+        </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="https://cdn.septimaentrada.com/uploads/media/2022/09/25/houston-romper-record-victorias-impuesto.jpg" alt="img1" class="d-block">
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://ahoramismo.com/wp-content/uploads/2026/04/astros-roster-move-ex-no-5-pitching-prospect.jpg?quality=65&strip=all" alt="img 2" class="d-block">
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://www.wfla.com/wp-content/uploads/sites/71/2022/10/AP22274119363968.jpg?w=876&h=493&crop=1" alt="img 3" class="d-block">
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    </div> 
+
+    <br><br>
+
+    <h3 style="background-color: slategray ; padding: 65px; font-size: 50px;" class="bungee-regular">_//<span style="color: #002D62;">HOU</span><span style="color: #EB6E1F;">STON</span> -   <span style="color: #EB6E1F;">Ast</span><span style="color: #002D62;">ros</span>\\_</h3>
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                
+                <h4 id="HOUSTON" class="josefin-sans tamaño">¿Quienes son?</h4> 
+                <p>fundados originalmente como los Houston Colt .45s en 1962, son una franquicia de Major League Baseball. <br><br>Pasaron de ser un equipo de expansión a convertirse en campeones de la Serie Mundial. A lo largo de su historia, los Astros han sido pioneros tanto dentro como fuera del campo, enfrentando desafíos, celebrando triunfos y dejando una huella indeleble en el béisbol. </p>
+            </div>
+        <div class="col">
+            <img style="margin-left: 65px; width: 350px;" src="data:image/png;base64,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" alt="">
+        </div>
+            
+            </div>
+            <div class="row">
+                <div class="col">
+                    <h4>Su camino a la gloria...</h4>
+                    <p>Su verdadero impulso llego en los años 2010, cuando terminaron un torneo en 2017 con la victoria en la Serie Mundial, Bajo la dirección del gerente general Jeff Luhnow y el mánager A.J. Hinch, el equipo adoptó un enfoque analítico y centrado en los datos para reconstruir su roster, lo que resultó en una combinación ganadora  </p>
+                </div> 
+                <div class="col">
+                    <h4>Popularidad</h4>
+                    <p>Su popularidad viene mayormente derivada de ser un gran equipo, uno capaz de darlo todo en el estadio, llegando a ser considerados una dinastía moderna con dos títulos de Serie Mundial.También por tener a grandes jugadores estrellas desde sus comienzos ya que fueron los principales vistos de este equipo.</p>
+                </div>
+        </div>
+    
+        <div style="margin: 130px; text-align: center; background-color: #718eaf;" class="col josefin-sans">
+            <h2  id="Mejores">///-\\\   Mejores jugadores   ///-\\\</h2>
+        </div>
+
+    <div class="container">
+    <div class="row gy-3">
+
+    <div class="col-md-4">
+        <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Yordan Alvarez (LF)</h5>
+            <img class="img-fluid" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRkjSYyI8OhNYDaOE1TxxuAU9aKB0cKj7Kt0fPS6ZUvOsx1nd7PrCtCp0JQck97Yro9oREa8Sgn0HB4Xb2_mR_qBw13V31GoSBrQ-EYkligSHw5J7Z74X26IWnq25oSVpqMPtW62tF_poFr&s=19" alt="">
+            <br><br>
+            <p class="card-text">Jonrones: 6 <br> Carreras impulsadas: 16 <br> OPS: 1.183 <br>AVG: 297</p>
+        </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Jose Altuve (2B)</h5>
+            <img class="img-fluid" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQkmLuY0czX6fW5_olGxgPF7khhHkpE5QTC6nA9MPbq6sFmvu8tPzDaJBl_bN82KZ1zyTtoCAU_68ZHCEMgHiSmTqwwVtSFZE48MMGHMBFStJTKRLDOg1EnhyHUCbCbBmCTsyZ4miDOy-g&s=19" alt="">
+            <br><br>
+            <p class="card-text">Jonrones: 3 <br> Carreras impulsadas: 8 <br> OPS:.860 <br>AVG: 288</p>  
+        </div>
+            </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Hunter Brown (SP)</h5>
+            <img class="img-fluid" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQJVvhR6GXFUIAB4VmTtXdv_3l1W2AWQAziVPxwIf7lhQo3Yt8RfJSdgj3fNzROPwvxfbfLM8Un81aF5tS_KDdbMGJjOn2AksFqePCu9iFkfeOtV8-IneqCx3M7JM39Tb98JccY7VFpalp3&s=19" alt="">
+            <br><br>
+            <p class="card-text">Ponches: 9 <br> ERA:0.84 <br>AVG: 297 <br>S%:64.3</p>
+        </div>
+        </div>
+    </div>
+
+    </div>
+    <div class="row g-4">
+        <div class="col-md-4">
+        <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Christian Walker (1B).</h5>
+            <img class="img-fluid" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRI_ORg7VOXZEqgiNuSVZc8sd6yvsx99vYsMmdNPHaPTElBB-wq-ksimuj3oBJeqb5i25gA6c5yrs-h8V15Bq0T3YcVzZ9-BUbjaE7dlDy4Iqe20oG8W2W8l26zFVOY5cfcfuUaAGXknZkg&s=19" alt="">
+            <br><br>
+            <p class="card-text">Jonrones: 4 <br> Carreras impulsadas: 15 <br> OPS: 9.83 <br>AVG: .340</p>
+        </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Jeremy Peña (SS)</h5>
+          <img class="img-fluid" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQnxpguD06C5u1NO3WyrlQI5SuSAppXlmIVPjR_SoInXHAFBF2xHgnVEgQRGvy0INfEfYfPDSMQuiy3K5hVIrWpgOi8999rTrenObkw-IbcyhlnUrXGD7OnVto6GtM8qUi2g-yAUeyAoq0&s=19" alt="">
+          <br><br>
+          <p class="card-text">Jonrones: 2 <br> Carreras impulsadas: 10 <br> OPS: .653 <br>AVG: 297 <br>Carreras anotadas:15</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Josh Jader (RP)</h5>
+          <img class="img-fluid" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQwW9iHZT5LCNzfBFlRaAEHhH8ZND93KWNvOKOzuT4oI2yQQgUxyq8lae3TEki-uzqd2dKK7p2c_B9PnkNiCwVf0cIvojbRnJjx6AO57OAawNBbs8UiWizSL92ZtPcZ3ElEiKliV92bJWMm&s=19" alt="">
+          <br><br>
+          <p class="card-text">Juegos Salvados:1 <br>ERA:0 <br> Ponches:6 <br>S%: N/A 0% </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<br><br><br><br><br><br><br><br><br>
+<center>
+    <a class="ola" href="#Inicio" style="text-decoration: none; color: #EB6E1F;">Volver arriba</a>
+    <br><br><br>
+</center>
+
+<footer style="background-color: #000000;">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <h5 style="font-size: 15px;">Houston-Astros//Pagina</h5>
+            </div>
+            <div class="col-4">
+                <h5 style="font-size: 15px;">Contacto</h5>
+                <p>Nery Alberto Castillo López</p>
+                <p>castilkonery@gmail.com</p>
+            </div>
+            <div class="col-4">
+                <h5 style="font-size: 15px;">Fuentes oficiales</h5>
+                <a style="color: #002D62;" href="https://www.holahouston.com/listings/houston-astros/22117/">holahouston.com</a>
+            </div>
+            <style style="border: solid white;  border-radius: 20px;"></style>
+        </div>
+        <div class="row">
+            <h2 style="font-size: 12px;">Creacion:2026/Abril</h2>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
